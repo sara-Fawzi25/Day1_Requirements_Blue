@@ -1,0 +1,251 @@
+/* ===== ملف الالوان والتنسيق (CSS) - ثيم Blue ===== */
+/* هذا الملف يستخدمه Design_and_Database و XML_Task مع بعض (نفس الملف بالظبط بالمجلدين) */
+/* الوان الموقع: midnightblue الهيدر والفوتر، darkslateblue القائمة والازرار، slateblue لما تأشرين على رابط، whitesmoke الخلفية */
+* {
+  box-sizing: border-box;
+}
+
+/* خط الصفحة ولون الخلفية والكتابة */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: whitesmoke;
+  color: black;
+}
+
+/* رأس الصفحة */
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 20px;
+  background-color: midnightblue;
+  color: white;
+}
+
+/* القائمة */
+nav {
+  background-color: darkslateblue;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+nav a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* لون الرابط لما تأشرين عليه */
+nav a:hover {
+  background-color: slateblue;
+}
+
+/* عرض المحتوى، غيري 960px اذا تبين اوسع او اصغر */
+main {
+  max-width: 960px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* شكل الخانات والازرار: padding المسافة الداخلية، border-radius تدوير الزوايا */
+input, textarea, button, .button {
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  font: inherit;
+}
+
+input, textarea {
+  width: 100%;
+}
+
+button, .button {
+  background-color: darkslateblue;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* خانة البحث */
+.search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* عرض الصور */
+.banner, .card img {
+  width: 100%;
+  height: auto;
+}
+
+/* كروت الالعاب جنب بعض، و gap المسافة بينها */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* لون وحدود المربعات */
+.card, .box {
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.card {
+  flex: 1 1 220px;
+  text-align: center;
+}
+
+.box {
+  margin-top: 20px;
+}
+
+/* صورة اللعبة وجدولها */
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* الجداول */
+.details img, .details table {
+  flex: 1 1 280px;
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid lightgray;
+  padding: 10px;
+  text-align: left;
+}
+
+.info {
+  border: 1px solid lightgray;
+  padding: 15px;
+  text-align: center;
+}
+
+/* فورم الطلب في عمودين */
+.order {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  align-items: end;
+}
+
+.order button {
+  width: 100%;
+}
+
+/* اسفل الصفحة */
+footer {
+  padding: 15px;
+  text-align: center;
+  background-color: midnightblue;
+  color: white;
+}
+
+footer a {
+  color: white;
+}
+
+/* يخفي عنوان خانة البحث */
+.hidden {
+  position: absolute;
+  left: -9999px;
+}
+
+/* للشاشات الصغيرة مثل الجوال */
+@media screen and (max-width: 600px) {
+  .order {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* روابط قسم العملاء */
+.submenu {
+  margin-bottom: 15px;
+}
+
+.box form p {
+  margin: 10px 0;
+}
+
+.box label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* زر الرجوع: في النص تحت */
+.back {
+  text-align: center;
+  margin-top: 25px;
+}
+.back a {
+  display: inline-block;
+  padding: 12px 40px;
+}
+
+/* احجام الخط */
+body {
+  font-size: 16px;
+}
+h1 {
+  font-size: 32px;
+}
+h2 {
+  font-size: 24px;
+}
+h3 {
+  font-size: 18px;
+}
+
+/* رابطين قسم العملاء: جنب بعض بدون شريط */
+.submenu {
+  background-color: transparent;
+}
+.submenu a {
+  display: inline-block;
+  padding: 5px 10px;
+  color: darkslateblue;
+  text-decoration: underline;
+}
+.submenu a:hover {
+  background-color: transparent;
+}
+
+/* رسالة النتيجة بعد الطلب او الاستفسار */
+.message {
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+}
+.message.ok {
+  background-color: #e6f4ea;
+  color: darkgreen;
+}
+.message.error {
+  background-color: #fdecea;
+  color: darkred;
+}
+output#total {
+  font-weight: bold;
+  color: midnightblue;
+}
